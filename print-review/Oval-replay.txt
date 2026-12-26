@@ -1,0 +1,9 @@
+Model lines 1448 to 71432, 69122 model commands including 67119 continuous spiral motions and 6 tagged turns.
+Body scanned 69122 motion or E commands, 68990 deposits, 6 turns, 28 layers. Arcs 697 helical 11. Model feed-only duration 00:12:48.45 spiral starts 00:01:25.83.
+Spiral deposits 67119, steepest spiral decline 0.07706133 mm/mm. XY step 0.005 mm.
+Peak spiral flow 1.05381 mm3/s, peak spiral Z speed 1.921462 mm/s.
+Peak older-bead overlap at 0.60 mm tip radius 0 mm nominal, 0 mm padded. Fresh trail 0.0592943 mm.
+Largest global dip 0.77229 with assumed 1.0 mm vertical gap, margin 0.22771 mm, line 62593 turn 5 rim (X115.5075 Y125.2345 Z2.07371) @00:11:14.29 prior 62270
+ALL trail worst 0.0592943 line 62581 turn 5 rim (X116.6023 Y125.3018 Z2.15655) @00:11:14.11 prior 62573 L27 role6 length 10.81853 >.01 10.53926 >.03 10.02079 >.05 9.49734 >.08 0 first line 62482 turn 5 rim (X125.5344 Y125.8505 Z2.84562) @00:11:12.61
+rim trail worst 0.0592943 line 62581 turn 5 rim (X116.6023 Y125.3018 Z2.15655) @00:11:14.11 prior 62573 L27 role6 length 10.81853 >.01 10.53926 >.03 10.02079 >.05 9.49734 >.08 0 first line 62482 turn 5 rim (X125.5344 Y125.8505 Z2.84562) @00:11:12.61
+PASS for model replay screen only. Equal-height contact remains possible.

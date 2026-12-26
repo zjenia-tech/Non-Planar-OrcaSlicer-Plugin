@@ -1,0 +1,24 @@
+[
+  {
+    "test": "Oval",
+    "job": "01-Oval-V6-X1C-44C.gcode.3mf",
+    "archive_sha256": "94167272224b3e041f61bd0ea5b049741e5664883d316fbe3a34501ef9135014",
+    "gcode_sha256": "38690f51ca71e3979703e95243fc7fc8033a84e711010792859e490e4baf7c08",
+    "crown_turns": 34,
+    "crown_moves": 8806,
+    "height_start_mm": 2.07371,
+    "height_end_mm": 2.96,
+    "note": "Commanded values from the archived V6 job. Physical dimensions and material properties were not measured."
+  },
+  {
+    "test": "Triangle",
+    "job": "02-Rounded-Triangle-V6-X1C-44C.gcode.3mf",
+    "archive_sha256": "15bc7841b967f6bab5b809ccebe3ff23a59c485aace6d773685c848b7b11f4fa",
+    "gcode_sha256": "211023dac14694444b154af2644fbdcaa6ab66d7c67d9496fb3fb1fe2eaefd1f",
+    "crown_turns": 34,
+    "crown_moves": 8744,
+    "height_start_mm": 2.07426,
+    "height_end_mm": 2.96,
+    "note": "Commanded values from the archived V6 job. Physical dimensions and material properties were not measured."
+  }
+]
